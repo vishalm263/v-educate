@@ -1,0 +1,26 @@
+{
+  "name": "learning-management-system",
+  "version": "1.0.0",
+  "description": "Production-ready Learning Management System using MERN stack",
+  "main": "server/server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd server && npm run dev",
+    "client:dev": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "install:client": "cd client && npm install",
+    "install:server": "cd server && npm install",
+    "install:all": "npm run install:client && npm run install:server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "learning-management-system"
+  },
+  "keywords": ["lms", "mern", "shadcn/ui", "education"],
+  "author": "",
+  "license": "MIT"
+}
